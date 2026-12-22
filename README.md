@@ -22,7 +22,7 @@ git remote add origin https://github.com/<your-account>/<your-repository>.git
 git push -u origin main
 ```
 
-`.github/workflows/pages.yml` 会通过 GitHub Actions 自动部署到 Pages。首次运行前，在仓库设置的 Pages 选项中将 Source 设为 `GitHub Actions`。发布完成后，隐私政策和技术支持地址分别为仓库 Pages 域名下的 `/privacy.html` 和 `/support.html`。
+在仓库设置的 Pages 选项中，将 Source 设为 `Deploy from a branch`，Branch 选择 `main`，目录选择 `/ (root)`。发布完成后，隐私政策和技术支持地址分别为仓库 Pages 域名下的 `/privacy.html` 和 `/support.html`。仓库中保留了 `.github/workflows/pages.yml`，如果以后为 GitHub 令牌开启 `workflow` 权限，也可以切换到 GitHub Actions 发布。
 
 ## 内容说明
 
